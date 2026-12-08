@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-08T01:25:41.755776+00:00",
+    "results": [
+      {
+        "ticker": "BHARTIARTL",
+        "price": NaN,
+        "sma20": 2106.9894634046054,
+        "sma50": 1962.9448889907526,
+        "delivery_pct": 68.93,
+        "delivery_source": "bhavcopy",
+        "volume": 4168333
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "price": NaN,
+        "sma20": 2071.800003854852,
+        "sma50": 1952.8591831752233,
+        "delivery_pct": 68.04,
+        "delivery_source": "bhavcopy",
+        "volume": 2783854
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "price": NaN,
+        "sma20": 502.6815779836554,
+        "sma50": 461.97244760941487,
+        "delivery_pct": 66.13,
+        "delivery_source": "bhavcopy",
+        "volume": 15453978
+      },
+      {
+        "ticker": "ICICIBANK",
+        "price": NaN,
+        "sma20": 1613.4894698293585,
+        "sma50": 1463.110199597417,
+        "delivery_pct": 59.5,
+        "delivery_source": "bhavcopy",
+        "volume": 8256192
+      },
+      {
+        "ticker": "RELIANCE",
+        "price": NaN,
+        "sma20": 1356.2999910053454,
+        "sma50": 1265.1040761519453,
+        "delivery_pct": 56.51,
+        "delivery_source": "bhavcopy",
+        "volume": 19455736
+      },
+      {
+        "ticker": "HDFCBANK",
+        "price": NaN,
+        "sma20": 832.8710519891036,
+        "sma50": 758.3551012934471,
+        "delivery_pct": 52.29,
+        "delivery_source": "bhavcopy",
+        "volume": 17559555
+      },
+      {
+        "ticker": "SBIN",
+        "price": NaN,
+        "sma20": 1113.2289460834704,
+        "sma50": 1022.3877526108099,
+        "delivery_pct": 51.22,
+        "delivery_source": "bhavcopy",
+        "volume": 7174767
+      }
+    ]
+  },
+  {
     "date": "2026-12-04T19:36:44.482914+00:00",
     "results": [
       {
@@ -526,83 +594,6 @@
         "delivery_pct": 50.13,
         "delivery_source": "bhavcopy",
         "volume": 12336744
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20T18:58:21.185820+00:00",
-    "results": [
-      {
-        "ticker": "ICICIBANK",
-        "price": NaN,
-        "sma20": 1493.7684133429277,
-        "sma50": 1407.5102015904017,
-        "delivery_pct": 69.26,
-        "delivery_source": "bhavcopy",
-        "volume": 17972748
-      },
-      {
-        "ticker": "LT",
-        "price": NaN,
-        "sma20": 3993.0473761307567,
-        "sma50": 3859.106121452487,
-        "delivery_pct": 67.7,
-        "delivery_source": "bhavcopy",
-        "volume": 2154273
-      },
-      {
-        "ticker": "BHARTIARTL",
-        "price": NaN,
-        "sma20": 2048.410528885691,
-        "sma50": 1909.806117466518,
-        "delivery_pct": 67.2,
-        "delivery_source": "bhavcopy",
-        "volume": 5284045
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "price": NaN,
-        "sma20": 470.4842111687911,
-        "sma50": 441.86122287049585,
-        "delivery_pct": 64.16,
-        "delivery_source": "bhavcopy",
-        "volume": 18942554
-      },
-      {
-        "ticker": "HDFCBANK",
-        "price": NaN,
-        "sma20": 753.4394723992599,
-        "sma50": 729.7520390724649,
-        "delivery_pct": 61.38,
-        "delivery_source": "bhavcopy",
-        "volume": 70096849
-      },
-      {
-        "ticker": "SBIN",
-        "price": NaN,
-        "sma20": 1025.0526251541942,
-        "sma50": 993.1663245376276,
-        "delivery_pct": 59.83,
-        "delivery_source": "bhavcopy",
-        "volume": 17520251
-      },
-      {
-        "ticker": "HINDUNILVR",
-        "price": NaN,
-        "sma20": 1940.2894801089637,
-        "sma50": 1914.9122463926976,
-        "delivery_pct": 57.53,
-        "delivery_source": "bhavcopy",
-        "volume": 1575171
-      },
-      {
-        "ticker": "RELIANCE",
-        "price": NaN,
-        "sma20": 1285.2736880653783,
-        "sma50": 1242.2204091597578,
-        "delivery_pct": 55.15,
-        "delivery_source": "bhavcopy",
-        "volume": 13166219
       }
     ]
   }
