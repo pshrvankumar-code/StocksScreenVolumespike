@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-10T01:17:44.655621+00:00",
+    "results": [
+      {
+        "ticker": "BHARTIARTL",
+        "price": NaN,
+        "sma20": 2102.2263055098683,
+        "sma50": 1972.3285634566328,
+        "delivery_pct": 66.47,
+        "delivery_source": "bhavcopy",
+        "volume": 8461043
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "price": NaN,
+        "sma20": 2097.7210500616775,
+        "sma50": 1965.0571413624043,
+        "delivery_pct": 65.84,
+        "delivery_source": "bhavcopy",
+        "volume": 2869414
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "price": NaN,
+        "sma20": 506.9815786261308,
+        "sma50": 466.52244785853793,
+        "delivery_pct": 65.6,
+        "delivery_source": "bhavcopy",
+        "volume": 15335510
+      },
+      {
+        "ticker": "LT",
+        "price": NaN,
+        "sma20": 4151.536852384868,
+        "sma50": 3920.4367426658164,
+        "delivery_pct": 59.79,
+        "delivery_source": "bhavcopy",
+        "volume": 2111986
+      },
+      {
+        "ticker": "ICICIBANK",
+        "price": NaN,
+        "sma20": 1621.8315750925165,
+        "sma50": 1476.257137376435,
+        "delivery_pct": 55.42,
+        "delivery_source": "bhavcopy",
+        "volume": 13699006
+      },
+      {
+        "ticker": "HDFCBANK",
+        "price": NaN,
+        "sma20": 840.9499993575247,
+        "sma50": 763.9418359873246,
+        "delivery_pct": 55.19,
+        "delivery_source": "bhavcopy",
+        "volume": 24422561
+      },
+      {
+        "ticker": "SBIN",
+        "price": NaN,
+        "sma20": 1123.3500012849506,
+        "sma50": 1028.1061214524873,
+        "delivery_pct": 54.09,
+        "delivery_source": "bhavcopy",
+        "volume": 9829297
+      },
+      {
+        "ticker": "RELIANCE",
+        "price": NaN,
+        "sma20": 1357.4420936986019,
+        "sma50": 1269.1632603236608,
+        "delivery_pct": 50.7,
+        "delivery_source": "bhavcopy",
+        "volume": 24234918
+      }
+    ]
+  },
+  {
     "date": "2026-12-08T22:13:11.426732+00:00",
     "results": [
       {
@@ -508,83 +585,6 @@
         "delivery_pct": 52.28,
         "delivery_source": "bhavcopy",
         "volume": 5124572
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24T20:59:38.582955+00:00",
-    "results": [
-      {
-        "ticker": "BHARTIARTL",
-        "price": 2128.5,
-        "sma20": 2065.8950012207033,
-        "sma50": 1920.533994140625,
-        "delivery_pct": 69.02,
-        "delivery_source": "bhavcopy",
-        "volume": 5700272
-      },
-      {
-        "ticker": "ICICIBANK",
-        "price": 1585.5,
-        "sma20": 1510.6449951171876,
-        "sma50": 1415.8819970703125,
-        "delivery_pct": 65.67,
-        "delivery_source": "bhavcopy",
-        "volume": 22243169
-      },
-      {
-        "ticker": "HINDUNILVR",
-        "price": 2019.0999755859375,
-        "sma20": 1956.1200073242187,
-        "sma50": 1918.4460009765626,
-        "delivery_pct": 64.29,
-        "delivery_source": "bhavcopy",
-        "volume": 1183144
-      },
-      {
-        "ticker": "HDFCBANK",
-        "price": 817.7999877929688,
-        "sma20": 764.3174987792969,
-        "sma50": 734.372998046875,
-        "delivery_pct": 63.2,
-        "delivery_source": "bhavcopy",
-        "volume": 55628667
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "price": 502.8500061035156,
-        "sma20": 476.3675003051758,
-        "sma50": 445.01199829101563,
-        "delivery_pct": 62.52,
-        "delivery_source": "bhavcopy",
-        "volume": 20539186
-      },
-      {
-        "ticker": "LT",
-        "price": 4099.89990234375,
-        "sma20": 4026.495007324219,
-        "sma50": 3869.1819970703127,
-        "delivery_pct": 59.37,
-        "delivery_source": "bhavcopy",
-        "volume": 1259578
-      },
-      {
-        "ticker": "SBIN",
-        "price": 1132.6500244140625,
-        "sma20": 1040.7574951171875,
-        "sma50": 999.097998046875,
-        "delivery_pct": 50.35,
-        "delivery_source": "bhavcopy",
-        "volume": 14924743
-      },
-      {
-        "ticker": "INFY",
-        "price": 1103.4000244140625,
-        "sma20": 1142.4375,
-        "sma50": 1088.992998046875,
-        "delivery_pct": 50.13,
-        "delivery_source": "bhavcopy",
-        "volume": 12339881
       }
     ]
   }
