@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-12T03:57:55.201339+00:00",
+    "results": [
+      {
+        "ticker": "HINDUNILVR",
+        "price": NaN,
+        "sma20": 2121.7842118112662,
+        "sma50": 1977.6020408163265,
+        "delivery_pct": 70.94,
+        "delivery_source": "bhavcopy",
+        "volume": 1052348
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "price": NaN,
+        "sma20": 509.64473684210526,
+        "sma50": 471.0765299894372,
+        "delivery_pct": 67.67,
+        "delivery_source": "bhavcopy",
+        "volume": 13605285
+      },
+      {
+        "ticker": "BHARTIARTL",
+        "price": NaN,
+        "sma20": 2093.063148900082,
+        "sma50": 1982.004073162468,
+        "delivery_pct": 61.97,
+        "delivery_source": "bhavcopy",
+        "volume": 4200310
+      },
+      {
+        "ticker": "SBIN",
+        "price": NaN,
+        "sma20": 1129.4184249074835,
+        "sma50": 1034.5959173708545,
+        "delivery_pct": 58.49,
+        "delivery_source": "bhavcopy",
+        "volume": 6726273
+      },
+      {
+        "ticker": "INFY",
+        "price": NaN,
+        "sma20": 1160.778962787829,
+        "sma50": 1127.0051045320472,
+        "delivery_pct": 56.71,
+        "delivery_source": "bhavcopy",
+        "volume": 17731099
+      },
+      {
+        "ticker": "HDFCBANK",
+        "price": NaN,
+        "sma20": 846.2973697060033,
+        "sma50": 769.3673469387755,
+        "delivery_pct": 54.61,
+        "delivery_source": "bhavcopy",
+        "volume": 26257524
+      }
+    ]
+  },
+  {
     "date": "2026-12-11T04:10:43.225229+00:00",
     "results": [
       {
@@ -499,92 +558,6 @@
         "delivery_pct": 51.83,
         "delivery_source": "bhavcopy",
         "volume": 2326072
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26T19:59:31.343355+00:00",
-    "results": [
-      {
-        "ticker": "BHARTIARTL",
-        "price": NaN,
-        "sma20": 2081.005261872944,
-        "sma50": 1928.3775460379463,
-        "delivery_pct": 69.73,
-        "delivery_source": "bhavcopy",
-        "volume": 3946690
-      },
-      {
-        "ticker": "ICICIBANK",
-        "price": NaN,
-        "sma20": 1529.6315725226152,
-        "sma50": 1421.6428546516263,
-        "delivery_pct": 61.7,
-        "delivery_source": "bhavcopy",
-        "volume": 15384079
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "price": NaN,
-        "sma20": 481.7421055843956,
-        "sma50": 447.5316311583227,
-        "delivery_pct": 61.14,
-        "delivery_source": "bhavcopy",
-        "volume": 10429068
-      },
-      {
-        "ticker": "HDFCBANK",
-        "price": NaN,
-        "sma20": 777.0684204101562,
-        "sma50": 738.4479581871811,
-        "delivery_pct": 60.3,
-        "delivery_source": "bhavcopy",
-        "volume": 70441313
-      },
-      {
-        "ticker": "HINDUNILVR",
-        "price": NaN,
-        "sma20": 1980.4000115645558,
-        "sma50": 1921.975511200574,
-        "delivery_pct": 59.1,
-        "delivery_source": "bhavcopy",
-        "volume": 2901957
-      },
-      {
-        "ticker": "LT",
-        "price": NaN,
-        "sma20": 4070.568423622533,
-        "sma50": 3872.1938725685586,
-        "delivery_pct": 53.74,
-        "delivery_source": "bhavcopy",
-        "volume": 1202556
-      },
-      {
-        "ticker": "RELIANCE",
-        "price": NaN,
-        "sma20": 1312.3473735608552,
-        "sma50": 1247.414286710778,
-        "delivery_pct": 52.45,
-        "delivery_source": "bhavcopy",
-        "volume": 20022652
-      },
-      {
-        "ticker": "INFY",
-        "price": NaN,
-        "sma20": 1139.4605263157894,
-        "sma50": 1092.0030592315052,
-        "delivery_pct": 52.32,
-        "delivery_source": "bhavcopy",
-        "volume": 16673075
-      },
-      {
-        "ticker": "TCS",
-        "price": NaN,
-        "sma20": 2450.3315815172696,
-        "sma50": 2312.499997508769,
-        "delivery_pct": 51.55,
-        "delivery_source": "bhavcopy",
-        "volume": 5532547
       }
     ]
   }
