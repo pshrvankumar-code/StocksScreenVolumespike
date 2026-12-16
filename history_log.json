@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-16T20:09:30.851399+00:00",
+    "results": [
+      {
+        "ticker": "KOTAKBANK",
+        "price": NaN,
+        "sma20": 513.8078966642681,
+        "sma50": 477.5612244897959,
+        "delivery_pct": 61.17,
+        "delivery_source": "bhavcopy",
+        "volume": 14747182
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "price": NaN,
+        "sma20": 2151.2842118112662,
+        "sma50": 1997.697960678412,
+        "delivery_pct": 60.69,
+        "delivery_source": "bhavcopy",
+        "volume": 1000088
+      },
+      {
+        "ticker": "BHARTIARTL",
+        "price": NaN,
+        "sma20": 2075.363146330181,
+        "sma50": 1998.171421595982,
+        "delivery_pct": 53.95,
+        "delivery_source": "bhavcopy",
+        "volume": 3369577
+      },
+      {
+        "ticker": "LT",
+        "price": NaN,
+        "sma20": 4153.642115542763,
+        "sma50": 3961.3632762675384,
+        "delivery_pct": 53.05,
+        "delivery_source": "bhavcopy",
+        "volume": 3888792
+      },
+      {
+        "ticker": "SBIN",
+        "price": NaN,
+        "sma20": 1135.123689350329,
+        "sma50": 1044.9877543546716,
+        "delivery_pct": 52.16,
+        "delivery_source": "bhavcopy",
+        "volume": 21939032
+      }
+    ]
+  },
+  {
     "date": "2026-12-16T04:56:39.420263+00:00",
     "results": [
       {
@@ -528,37 +578,5 @@
   {
     "date": "2026-12-03T13:10:37.944533+00:00",
     "results": []
-  },
-  {
-    "date": "2026-12-02T08:30:04.941580+00:00",
-    "results": [
-      {
-        "ticker": "HINDUNILVR",
-        "price": 2144.199951171875,
-        "sma20": 2045.2800048828126,
-        "sma50": 1942.4480004882812,
-        "delivery_pct": 63.73,
-        "delivery_source": "bhavcopy",
-        "volume": 961514
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "price": 516.8499755859375,
-        "sma20": 494.60999908447263,
-        "sma50": 456.53599853515624,
-        "delivery_pct": 60.29,
-        "delivery_source": "bhavcopy",
-        "volume": 11206162
-      },
-      {
-        "ticker": "BHARTIARTL",
-        "price": 2055.300048828125,
-        "sma20": 2106.234997558594,
-        "sma50": 1952.5479931640625,
-        "delivery_pct": 60.23,
-        "delivery_source": "bhavcopy",
-        "volume": 6206938
-      }
-    ]
   }
 ]
