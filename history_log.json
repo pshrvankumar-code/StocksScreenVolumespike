@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-17T17:05:13.183707+00:00",
+    "results": [
+      {
+        "ticker": "BHARTIARTL",
+        "price": 2038.0,
+        "sma20": 2067.934991455078,
+        "sma50": 2003.7859936523437,
+        "delivery_pct": 66.56,
+        "delivery_source": "bhavcopy",
+        "volume": 3944168
+      },
+      {
+        "ticker": "SBIN",
+        "price": 1082.800048828125,
+        "sma20": 1129.4575073242188,
+        "sma50": 1048.0640002441405,
+        "delivery_pct": 61.24,
+        "delivery_source": "bhavcopy",
+        "volume": 8010970
+      },
+      {
+        "ticker": "ICICIBANK",
+        "price": 1659.5,
+        "sma20": 1646.1300048828125,
+        "sma50": 1521.7859985351563,
+        "delivery_pct": 60.92,
+        "delivery_source": "bhavcopy",
+        "volume": 13393515
+      },
+      {
+        "ticker": "HDFCBANK",
+        "price": 877.5,
+        "sma20": 860.4700012207031,
+        "sma50": 784.2990002441406,
+        "delivery_pct": 59.17,
+        "delivery_source": "bhavcopy",
+        "volume": 29840170
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "price": 518.9000244140625,
+        "sma20": 515.170002746582,
+        "sma50": 480.40800048828123,
+        "delivery_pct": 58.11,
+        "delivery_source": "bhavcopy",
+        "volume": 10607249
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "price": 2167.0,
+        "sma20": 2161.170001220703,
+        "sma50": 2007.8160009765625,
+        "delivery_pct": 57.49,
+        "delivery_source": "bhavcopy",
+        "volume": 856499
+      },
+      {
+        "ticker": "RELIANCE",
+        "price": 1244.0,
+        "sma20": 1331.4449890136718,
+        "sma50": 1279.3879956054689,
+        "delivery_pct": 56.69,
+        "delivery_source": "bhavcopy",
+        "volume": 18361461
+      },
+      {
+        "ticker": "LT",
+        "price": 4290.0,
+        "sma20": 4167.010009765625,
+        "sma50": 3978.7360107421873,
+        "delivery_pct": 55.82,
+        "delivery_source": "bhavcopy",
+        "volume": 1525641
+      },
+      {
+        "ticker": "TCS",
+        "price": 2495.0,
+        "sma20": 2567.280029296875,
+        "sma50": 2463.8180078125,
+        "delivery_pct": 55.13,
+        "delivery_source": "bhavcopy",
+        "volume": 3894654
+      }
+    ]
+  },
+  {
     "date": "2026-12-16T20:09:30.851399+00:00",
     "results": [
       {
@@ -574,9 +660,5 @@
         "volume": 9931641
       }
     ]
-  },
-  {
-    "date": "2026-12-03T13:10:37.944533+00:00",
-    "results": []
   }
 ]
