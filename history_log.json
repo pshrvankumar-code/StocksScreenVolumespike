@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-22T17:51:10.676689+00:00",
+    "results": [
+      {
+        "ticker": "ICICIBANK",
+        "price": 1620.0,
+        "sma20": 1648.4450073242188,
+        "sma50": 1538.4139990234376,
+        "delivery_pct": 69.75,
+        "delivery_source": "bhavcopy",
+        "volume": 10034704
+      },
+      {
+        "ticker": "BHARTIARTL",
+        "price": 1990.0,
+        "sma20": 2046.6899963378905,
+        "sma50": 2014.9919946289062,
+        "delivery_pct": 68.88,
+        "delivery_source": "bhavcopy",
+        "volume": 7533748
+      },
+      {
+        "ticker": "HDFCBANK",
+        "price": 864.7000122070312,
+        "sma20": 866.6700042724609,
+        "sma50": 794.3620007324218,
+        "delivery_pct": 65.13,
+        "delivery_source": "bhavcopy",
+        "volume": 21762937
+      },
+      {
+        "ticker": "RELIANCE",
+        "price": 1235.0,
+        "sma20": 1312.064990234375,
+        "sma50": 1281.6439965820311,
+        "delivery_pct": 64.66,
+        "delivery_source": "bhavcopy",
+        "volume": 9039144
+      },
+      {
+        "ticker": "KOTAKBANK",
+        "price": 514.25,
+        "sma20": 516.9425018310546,
+        "sma50": 485.4120001220703,
+        "delivery_pct": 64.57,
+        "delivery_source": "bhavcopy",
+        "volume": 15740445
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "price": 2152.5,
+        "sma20": 2179.150012207031,
+        "sma50": 2025.8220043945312,
+        "delivery_pct": 64.08,
+        "delivery_source": "bhavcopy",
+        "volume": 598991
+      },
+      {
+        "ticker": "LT",
+        "price": 4259.0,
+        "sma20": 4184.7,
+        "sma50": 4014.2800048828126,
+        "delivery_pct": 63.81,
+        "delivery_source": "bhavcopy",
+        "volume": 1582212
+      },
+      {
+        "ticker": "SBIN",
+        "price": 1086.199951171875,
+        "sma20": 1120.8300048828125,
+        "sma50": 1056.632999267578,
+        "delivery_pct": 55.95,
+        "delivery_source": "bhavcopy",
+        "volume": 11883244
+      }
+    ]
+  },
+  {
     "date": "2026-12-21T20:04:02.308218+00:00",
     "results": [
       {
@@ -608,74 +685,6 @@
         "delivery_pct": 50.7,
         "delivery_source": "bhavcopy",
         "volume": 24234918
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08T22:13:11.426732+00:00",
-    "results": [
-      {
-        "ticker": "BHARTIARTL",
-        "price": NaN,
-        "sma20": 2104.2420975534537,
-        "sma50": 1967.4714205994899,
-        "delivery_pct": 68.93,
-        "delivery_source": "bhavcopy",
-        "volume": 6813152
-      },
-      {
-        "ticker": "HINDUNILVR",
-        "price": NaN,
-        "sma20": 2083.8789447985196,
-        "sma50": 1958.530609753667,
-        "delivery_pct": 68.04,
-        "delivery_source": "bhavcopy",
-        "volume": 3315190
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "price": NaN,
-        "sma20": 504.91315821597453,
-        "sma50": 464.1999991280692,
-        "delivery_pct": 66.13,
-        "delivery_source": "bhavcopy",
-        "volume": 12729978
-      },
-      {
-        "ticker": "ICICIBANK",
-        "price": NaN,
-        "sma20": 1617.7526277240954,
-        "sma50": 1469.4816271723532,
-        "delivery_pct": 59.5,
-        "delivery_source": "bhavcopy",
-        "volume": 16975336
-      },
-      {
-        "ticker": "RELIANCE",
-        "price": NaN,
-        "sma20": 1357.2999910053454,
-        "sma50": 1266.961219009088,
-        "delivery_pct": 56.51,
-        "delivery_source": "bhavcopy",
-        "volume": 24614624
-      },
-      {
-        "ticker": "HDFCBANK",
-        "price": NaN,
-        "sma20": 837.1210519891036,
-        "sma50": 761.0438768036512,
-        "delivery_pct": 52.29,
-        "delivery_source": "bhavcopy",
-        "volume": 33922717
-      },
-      {
-        "ticker": "SBIN",
-        "price": NaN,
-        "sma20": 1119.0868433902137,
-        "sma50": 1025.1571418606504,
-        "delivery_pct": 51.22,
-        "delivery_source": "bhavcopy",
-        "volume": 12795384
       }
     ]
   }
